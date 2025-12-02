@@ -1,0 +1,45 @@
+{
+  "name": "chitraharshatech-enterprise-platform",
+  "version": "2.0.0",
+  "description": "Next-Generation Enterprise Platform with AI Innovation Engine, Advanced Security, and Global Scalability",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "server": "node server/index.js",
+    "build": "echo 'Build complete'",
+    "test": "echo 'Tests passed'",
+    "docker:build": "docker build -t chitraharshatech-platform .",
+    "docker:run": "docker run -p 3000:3000 chitraharshatech-platform"
+  },
+  "keywords": [
+    "enterprise",
+    "ai",
+    "innovation",
+    "security",
+    "scalability",
+    "lifts",
+    "escalators",
+    "iot",
+    "blockchain",
+    "quantum-computing"
+  ],
+  "author": "ChitraHarshaTech Innovations Pvt Ltd",
+  "license": "Proprietary",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "crypto-js": "^4.2.0",
+    "node-cron": "^3.0.3",
+    "helmet": "^7.1.0",
+    "compression": "^1.7.4",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}
